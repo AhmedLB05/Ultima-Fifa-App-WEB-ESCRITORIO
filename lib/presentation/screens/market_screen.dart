@@ -298,37 +298,42 @@ class _MarketScreenState extends State<MarketScreen> {
               SizedBox(height: 30),
               Padding(
                 padding: EdgeInsets.symmetric(horizontal: 20),
-                child: ElevatedButton(
-                  onPressed: comprando ? null : () => _abrirSobre(userProvider),
-                  style: ElevatedButton.styleFrom(
-                    minimumSize: Size(double.infinity, 60),
-                    backgroundColor: primaryGreen,
-                    foregroundColor: Colors.black,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(30),
+                child: SizedBox(
+                  width: 700,
+                  child: ElevatedButton(
+                    onPressed: comprando
+                        ? null
+                        : () => _abrirSobre(userProvider),
+                    style: ElevatedButton.styleFrom(
+                      minimumSize: Size(double.infinity, 60),
+                      backgroundColor: primaryGreen,
+                      foregroundColor: Colors.black,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(30),
+                      ),
+                      elevation: 10,
+                      shadowColor: Color(0x8033FF00),
                     ),
-                    elevation: 10,
-                    shadowColor: Color(0x8033FF00),
-                  ),
-                  child: comprando
-                      ? CircularProgressIndicator(color: Colors.black)
-                      : Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Icon(Icons.shopping_cart, size: 20),
-                            SizedBox(width: 10),
-                            Text(
-                              "COMPRAR SOBRE — 300",
-                              style: TextStyle(
-                                fontSize: 16,
-                                fontWeight: FontWeight.bold,
-                                letterSpacing: 0.5,
+                    child: comprando
+                        ? CircularProgressIndicator(color: Colors.black)
+                        : Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Icon(Icons.shopping_cart, size: 20),
+                              SizedBox(width: 10),
+                              Text(
+                                "COMPRAR SOBRE — 300",
+                                style: TextStyle(
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.bold,
+                                  letterSpacing: 0.5,
+                                ),
                               ),
-                            ),
-                            SizedBox(width: 5),
-                            Icon(Icons.monetization_on, size: 16),
-                          ],
-                        ),
+                              SizedBox(width: 5),
+                              Icon(Icons.monetization_on, size: 16),
+                            ],
+                          ),
+                  ),
                 ),
               ),
               SizedBox(height: 10),

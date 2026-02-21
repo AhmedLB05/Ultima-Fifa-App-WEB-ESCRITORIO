@@ -58,6 +58,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
               SizedBox(height: 30),
               Container(
                 padding: EdgeInsets.all(25),
+                width: 700,
                 decoration: BoxDecoration(
                   color: tarjetaOscura,
                   borderRadius: BorderRadius.circular(30),
